@@ -8,3 +8,4 @@
 - `2026-06-02 10:47:45 +0530` — update route stop ordering logic
 - `2026-06-02 11:00:36 +0530` — clean up gps telemetry schema notes
 - `2026-06-02 12:24:53 +0530` — refine depot proximity matrix calc
+- `2026-06-02 12:51:30 +0530` — misc updates
