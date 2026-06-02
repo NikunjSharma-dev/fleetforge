@@ -5,3 +5,4 @@
 - `2026-05-26 20:52:59 +0530` — polish documentation notes
 - `2026-05-29 12:43:48 +0530` — adjust logging output
 - `2026-05-30 18:50:29 +0530` — simplify config handling
+- `2026-06-02 10:47:45 +0530` — update route stop ordering logic
