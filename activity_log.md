@@ -12,3 +12,4 @@
 - `2026-06-02 13:32:07 +0530` — tighten validation checks
 - `2026-06-02 14:07:17 +0530` — polish documentation notes
 - `2026-06-02 15:33:21 +0530` — clean up formatting
+- `2026-06-02 16:00:14 +0530` — refine depot proximity matrix calc
