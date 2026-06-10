@@ -14,3 +14,4 @@
 - `2026-06-02 15:33:21 +0530` — clean up formatting
 - `2026-06-02 16:00:14 +0530` — refine depot proximity matrix calc
 - `2026-06-10 11:04:03 +0530` — refactor helper logic
+- `2026-06-10 12:21:28 +0530` — fix edge case
