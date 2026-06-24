@@ -17,3 +17,4 @@
 - `2026-06-10 12:21:28 +0530` — fix edge case
 - `2026-06-18 11:30:02 +0530` — refine depot proximity matrix calc
 - `2026-06-18 14:17:38 +0530` — clean up formatting
+- `2026-06-24 22:45:24 +0530` — refine depot proximity matrix calc
