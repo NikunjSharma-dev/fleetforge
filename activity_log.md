@@ -22,3 +22,4 @@
 - `2026-06-26 11:52:49 +0530` — minor cleanup
 - `2026-06-26 11:58:54 +0530` — update route stop ordering logic
 - `2026-06-26 13:27:20 +0530` — refactor helper logic
+- `2026-06-26 14:37:58 +0530` — simplify config handling
