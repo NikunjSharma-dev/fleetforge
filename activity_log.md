@@ -28,3 +28,4 @@
 - `2026-07-07 17:09:29 +0530` — polish documentation notes
 - `2026-07-07 18:05:25 +0530` — clean up gps telemetry schema notes
 - `2026-07-07 18:21:04 +0530` — fix edge case
+- `2026-07-07 19:13:17 +0530` — tighten validation checks
