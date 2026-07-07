@@ -25,3 +25,4 @@
 - `2026-06-26 14:37:58 +0530` — simplify config handling
 - `2026-07-07 15:53:49 +0530` — misc updates
 - `2026-07-07 16:15:00 +0530` — update notes
+- `2026-07-07 17:09:29 +0530` — polish documentation notes
