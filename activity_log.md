@@ -29,3 +29,4 @@
 - `2026-07-07 18:05:25 +0530` — clean up gps telemetry schema notes
 - `2026-07-07 18:21:04 +0530` — fix edge case
 - `2026-07-07 19:13:17 +0530` — tighten validation checks
+- `2026-07-10 16:59:46 +0530` — fix off-by-one bug
