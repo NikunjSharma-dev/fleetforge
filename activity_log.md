@@ -31,3 +31,4 @@
 - `2026-07-07 19:13:17 +0530` — tighten validation checks
 - `2026-07-10 16:59:46 +0530` — fix off-by-one bug
 - `2026-07-10 17:39:50 +0530` — minor cleanup
+- `2026-07-10 18:56:39 +0530` — improve error messages
