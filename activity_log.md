@@ -38,3 +38,4 @@
 - `2026-07-15 13:09:05 +0530` — refine depot proximity matrix calc
 - `2026-07-15 13:17:33 +0530` — reorganize module structure
 - `2026-07-15 14:16:46 +0530` — update route stop ordering logic
+- `2026-07-15 15:29:52 +0530` — clean up gps telemetry schema notes
