@@ -40,3 +40,4 @@
 - `2026-07-15 14:16:46 +0530` — update route stop ordering logic
 - `2026-07-15 15:29:52 +0530` — clean up gps telemetry schema notes
 - `2026-07-15 16:04:44 +0530` — clean up formatting
+- `2026-07-15 17:27:00 +0530` — refactor helper logic
