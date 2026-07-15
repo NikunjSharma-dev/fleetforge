@@ -36,3 +36,4 @@
 - `2026-07-14 13:40:31 +0530` — refine depot proximity matrix calc
 - `2026-07-14 14:52:16 +0530` — simplify config handling
 - `2026-07-15 13:09:05 +0530` — refine depot proximity matrix calc
+- `2026-07-15 13:17:33 +0530` — reorganize module structure
