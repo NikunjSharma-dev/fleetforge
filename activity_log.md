@@ -44,3 +44,4 @@
 - `2026-07-23 19:25:17 +0530` — fix edge case
 - `2026-08-09 20:06:16 +0530` — refine depot proximity matrix calc
 - `2026-08-09 21:57:02 +0530` — simplify config handling
+- `2026-08-12 12:05:59 +0530` — improve error messages
