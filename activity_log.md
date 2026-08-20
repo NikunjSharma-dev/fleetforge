@@ -48,3 +48,4 @@
 - `2026-08-12 12:26:48 +0530` — adjust logging output
 - `2026-08-20 15:49:04 +0530` — polish documentation notes
 - `2026-08-20 16:44:43 +0530` — refactor helper logic
+- `2026-08-20 18:09:49 +0530` — clean up formatting
