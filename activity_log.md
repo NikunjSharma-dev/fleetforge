@@ -51,3 +51,4 @@
 - `2026-08-20 18:09:49 +0530` — clean up formatting
 - `2026-08-20 18:58:53 +0530` — update notes
 - `2026-09-03 12:53:02 +0530` — tighten validation checks
+- `2026-09-03 13:45:57 +0530` — clean up gps telemetry schema notes
