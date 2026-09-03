@@ -50,3 +50,4 @@
 - `2026-08-20 16:44:43 +0530` — refactor helper logic
 - `2026-08-20 18:09:49 +0530` — clean up formatting
 - `2026-08-20 18:58:53 +0530` — update notes
+- `2026-09-03 12:53:02 +0530` — tighten validation checks
